@@ -48,7 +48,7 @@ See some examples
 #### Source dependencies
 
 If you need to install dependencies from source, add a
-[vcstool](https://github.com/dirk-thomas/vcstool) yaml file to:
+[vcs2l](https://github.com/ros-infrastructure/vcs2l) yaml file to:
 
 * `.github/ci/dependencies.yaml` : Installed for all versions
 * `.github/ci-<system version>/dependencies.yaml` : where `<system version>`
